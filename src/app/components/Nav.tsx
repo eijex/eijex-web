@@ -10,12 +10,12 @@ export default function Nav() {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex justify-between items-center gap-4">
         <Link
           href="/"
-          className="font-extrabold text-lg bg-gradient-to-r from-teal-400 to-green-900 bg-clip-text text-transparent"
+          className="text-xl font-extrabold tracking-tight bg-gradient-to-r from-teal-500 to-green-900 bg-clip-text text-transparent dark:from-teal-300 dark:to-emerald-500 whitespace-nowrap"
         >
           eijex
         </Link>
         <div className="flex items-center gap-3 sm:gap-4 text-sm text-slate-500 dark:text-slate-400">
-          <div className="hidden items-center gap-4 md:flex">
+          <div className="hidden items-center gap-4 whitespace-nowrap lg:flex">
             <NavActiveLink href="/about">About</NavActiveLink>
             <EcosystemLink className="hover:text-slate-900 dark:hover:text-white transition-colors">
               Stack
@@ -37,7 +37,7 @@ export default function Nav() {
           >
             GitHub
           </a>
-          <details className="group relative md:hidden">
+          <details className="group relative lg:hidden">
             <summary className="cursor-pointer list-none rounded-full border border-slate-200 px-3 py-2 text-xs font-semibold text-slate-700 transition-colors hover:border-slate-400 dark:border-slate-700 dark:text-slate-200 dark:hover:border-slate-500">
               Menu <span aria-hidden="true">▾</span>
             </summary>

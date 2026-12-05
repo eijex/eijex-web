@@ -85,12 +85,10 @@ export default function ValidationHubPage() {
             Versioned evidence, without collapsing scientific states.
           </h1>
           <p className="mt-7 max-w-3xl text-xl leading-relaxed text-slate-600 dark:text-slate-300">
-            ValidationHub is the open evidence-registry foundation for canonical
-            identity, append-only lineage, review state, and evidence-package
-            references across Eijex research workflows.
+            ValidationHub is the computational quality-control (Applicability Gate &amp; Tier 0–2 QC) and open evidence-registry companion layer supporting FactorForge&apos;s constraint-aware dynamic programming framework—providing canonical identity, computational characterization, append-only lineage, and explicit verification states across Eijex research workflows.
           </p>
           <div className="mt-9 flex flex-wrap gap-3 text-sm font-bold">
-            {["Evidence registry", "Append-only lineage", "Permissioned records"].map(
+            {["Applicability-gated QC", "Evidence registry", "Append-only lineage", "Permissioned records"].map(
               (label) => (
                 <span
                   key={label}

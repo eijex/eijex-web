@@ -17,19 +17,12 @@ export default function FactorForgePage() {
       <section className="border-b border-teal-100 bg-gradient-to-br from-teal-50 via-white to-green-50 px-6 py-24 dark:border-teal-900/50 dark:from-slate-950 dark:via-slate-900 dark:to-teal-950/30">
         <div className="mx-auto max-w-5xl">
           <Link href="/" className="text-sm font-bold text-teal-700 hover:text-teal-900 dark:text-teal-300 dark:hover:text-teal-200">← eijex home</Link>
-          <p className="mt-12 text-sm font-bold uppercase tracking-[0.25em] text-teal-700 dark:text-teal-300">FactorForge technical whitepaper</p>
-          <h1 className="mt-5 max-w-4xl text-5xl font-extrabold leading-tight tracking-tight text-slate-900 dark:text-white sm:text-7xl">
+          <h1 className="mt-10 max-w-4xl text-5xl font-extrabold leading-[0.98] tracking-[-0.035em] text-slate-900 dark:text-white sm:text-7xl">
             Deterministic CPU-First Core.
           </h1>
-          <p className="mt-7 max-w-2xl text-xl leading-relaxed text-slate-600 dark:text-slate-300">
-            Reproducible CDS design with explicit constraints, reviewable outputs, and deterministic optimization with explicit review boundaries.
+          <p className="mt-7 max-w-[65ch] text-lg leading-relaxed text-slate-600 dark:text-slate-300">
+            FactorForge is a constraint-aware sequence design framework that formulates biological design problems as mathematical optimization problems and solves them using dynamic programming (DP) under synthesis-motif, GC, and structural constraints while preserving the amino acid sequence. Its integrated quality control framework (ValidationHub) provides computational characterization, applicability-gated verification, and traceability of the resulting sequences; wet-lab biological efficacy requires separate experimental validation.
           </p>
-          <div className="mt-10 flex flex-wrap gap-3 text-sm font-bold">
-            <span className="rounded-full bg-teal-600 px-4 py-2 text-white">DBTL Design Anchor</span>
-            <span className="rounded-full bg-teal-800 px-4 py-2 text-white">v3.5.11</span>
-            <span className="rounded-full bg-slate-800 px-4 py-2 text-white">Rule Gen 1 · DP v2/v2.1.1 Gen 2 · sLLM Gen 3 Preview</span>
-            <span className="rounded-full border border-slate-300 px-4 py-2 text-slate-600 dark:border-slate-600 dark:text-slate-300">RSPA-aligned evidence boundaries</span>
-          </div>
         </div>
       </section>
 
@@ -48,8 +41,7 @@ export default function FactorForgePage() {
         <div className="mx-auto max-w-5xl">
           <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
             <div>
-              <p className="text-sm font-bold uppercase tracking-widest text-teal-600 dark:text-teal-400">Version contract</p>
-              <h2 className="mt-3 text-3xl font-bold text-slate-900 dark:text-white">One product release. Independently versioned engines.</h2>
+                            <h2 className="text-3xl font-extrabold tracking-[-0.025em] text-slate-900 dark:text-white">One product release. Independently versioned engines.</h2>
             </div>
             <p className="font-mono text-sm font-bold text-teal-700 dark:text-teal-300">FactorForge {CURRENT_APP_VERSION}</p>
           </div>
@@ -86,8 +78,7 @@ export default function FactorForgePage() {
 
       <section className="border-b border-slate-200 px-6 py-20 dark:border-slate-800 bg-slate-50 dark:bg-slate-900/50">
         <div className="mx-auto max-w-5xl">
-          <p className="text-sm font-bold uppercase tracking-widest text-teal-600 dark:text-teal-400">Biological Guardrails</p>
-          <h2 className="mt-3 text-3xl font-bold text-slate-900 dark:text-white">Findings and laboratory policy, kept separate.</h2>
+                    <h2 className="text-3xl font-extrabold tracking-[-0.025em] text-slate-900 dark:text-white">Findings and laboratory policy, kept separate.</h2>
           <p className="mt-5 max-w-3xl text-lg leading-relaxed text-slate-600 dark:text-slate-300">
             FactorForge records deterministic sequence findings separately from the policy used to review them. A versioned SOP profile can classify supported findings as required, preferred, informational, or ignored while retaining profile provenance. The bundled conservative profile is an editable starting template, not a complete or approved SOP for any named laboratory, and advisory scans do not establish biological risk or wet-lab performance.
           </p>
@@ -97,8 +88,7 @@ export default function FactorForgePage() {
       <section className="px-6 py-20">
         <div className="mx-auto grid max-w-5xl gap-12 lg:grid-cols-[1fr_0.9fr]">
           <div>
-            <p className="text-sm font-bold uppercase tracking-widest text-teal-600 dark:text-teal-400">Architecture & transparency</p>
-            <h2 className="mt-3 text-3xl font-bold text-slate-900 dark:text-white">Two lanes, one evidence boundary.</h2>
+                        <h2 className="text-3xl font-extrabold tracking-[-0.025em] text-slate-900 dark:text-white">Two lanes, one evidence boundary.</h2>
             <div className="mt-8 space-y-6 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
               <div className="rounded-2xl border border-teal-200 bg-teal-50/70 p-5 dark:border-teal-800 dark:bg-teal-950/30">
                 <h3 className="font-extrabold text-teal-800 dark:text-teal-200">Production (Deterministic)</h3>
@@ -111,7 +101,7 @@ export default function FactorForgePage() {
             </div>
           </div>
           <div>
-            <p className="text-sm font-bold uppercase tracking-widest text-slate-400">Output provenance</p>
+            <h3 className="text-sm font-bold text-slate-700 dark:text-slate-300">Output provenance</h3>
             <pre className="mt-4 overflow-x-auto rounded-2xl bg-slate-950 p-6 text-sm leading-7 text-teal-300 shadow-xl"><code>{`{
   "generator": "cpu_deterministic_dp",
   "lane": "production",
@@ -124,8 +114,7 @@ export default function FactorForgePage() {
 
       <section className="border-t border-slate-200 bg-slate-50 px-6 py-16 dark:border-slate-800 dark:bg-slate-950">
         <div className="mx-auto max-w-5xl">
-          <p className="text-sm font-bold uppercase tracking-widest text-teal-600 dark:text-teal-400">DP v2.1.1 local-guard contract</p>
-          <h2 className="mt-3 text-3xl font-bold text-slate-900 dark:text-white">Three axes, with local composition and evidence classes kept separate.</h2>
+          <h2 className="text-3xl font-extrabold tracking-[-0.025em] text-slate-900 dark:text-white">Three axes, with local composition and evidence classes kept separate.</h2>
           <div className="mt-8 grid gap-4 md:grid-cols-3">
             {[
               ['Assembly feasibility', 'HARD', 'Configured global GC, Type IIS motifs, and homopolymers of 6 nt or longer are enforced by deterministic search.'],
@@ -147,8 +136,7 @@ export default function FactorForgePage() {
 
       <section className="border-t border-slate-200 px-6 py-16 dark:border-slate-800">
         <div className="mx-auto max-w-5xl">
-          <p className="text-sm font-bold uppercase tracking-widest text-purple-600 dark:text-purple-300">Discovery slate · v3.5.0</p>
-          <h2 className="mt-3 text-3xl font-bold text-slate-900 dark:text-white">Several research hypotheses, one deterministic evidence boundary.</h2>
+          <h2 className="text-3xl font-extrabold tracking-[-0.025em] text-slate-900 dark:text-white">Several research hypotheses, one deterministic evidence boundary.</h2>
           <div className="mt-8 grid gap-4 md:grid-cols-3">
             {[
               ['Top-K slate', 'Versioned design contracts create a diverse pool; every emitted candidate passes the shared hard-constraint filter.'],
@@ -167,9 +155,8 @@ export default function FactorForgePage() {
 
       <section className="border-t border-slate-200 px-6 py-20 dark:border-slate-800">
         <div className="mx-auto max-w-5xl">
-          <p className="text-sm font-bold uppercase tracking-widest text-teal-600 dark:text-teal-400">Algorithm</p>
-          <h2 className="mt-3 text-3xl font-bold text-slate-900 dark:text-white">Constrained CAI maximization, computed exactly.</h2>
-          <p className="mt-4 max-w-2xl text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+          <h2 className="text-3xl font-extrabold tracking-[-0.025em] text-slate-900 dark:text-white">Constrained CAI maximization, computed exactly.</h2>
+          <p className="mt-4 max-w-[65ch] text-sm leading-relaxed text-slate-600 dark:text-slate-300">
             For a fixed protein and a configured GC% target range, <code className="rounded bg-slate-100 px-1.5 py-0.5 text-xs dark:bg-slate-800">feasibility_best</code> searches every synonymous CDS that encodes the protein and returns the one with the highest Codon Adaptation Index inside that range - an exact dynamic-programming solution, not a heuristic approximation.
           </p>
           <div className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2">

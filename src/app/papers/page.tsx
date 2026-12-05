@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import Nav from "@/app/components/Nav";
 import Footer from "@/app/components/Footer";
 
@@ -58,13 +57,10 @@ export default function PapersPage() {
         <main className="max-w-5xl mx-auto px-4 sm:px-6 py-12 space-y-10">
           {/* Header */}
           <div className="border-b border-slate-200 dark:border-slate-800 pb-8 space-y-3">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-50 dark:bg-teal-950/60 border border-teal-200 dark:border-teal-800 text-xs font-semibold text-teal-800 dark:text-teal-300">
-              <span>📄</span> Academic Literature &amp; Evidence Hub
-            </div>
-            <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white">
+            <h1 className="text-3xl sm:text-4xl font-extrabold tracking-[-0.03em] text-slate-900 dark:text-white">
               Papers &amp; Preprints
             </h1>
-            <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300 max-w-3xl leading-relaxed">
+            <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300 max-w-[65ch] leading-relaxed">
               Official open-access preprints and peer-reviewed publications supporting the Eijex bio-design platform. All published works are tied to reproducible code, open benchmark datasets, and auditable evidence bundles.
             </p>
           </div>
@@ -105,16 +101,16 @@ export default function PapersPage() {
                 </div>
 
                 {/* Abstract */}
-                <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed bg-slate-50 dark:bg-slate-950/40 p-4 rounded-xl border border-slate-100 dark:border-slate-800">
+                <p className="border-l-2 border-teal-500/60 pl-4 text-sm text-slate-600 dark:text-slate-300 leading-relaxed max-w-[65ch]">
                   {paper.abstract}
                 </p>
 
                 {/* Highlights */}
-                <div className="space-y-1.5">
-                  <h3 className="text-xs font-bold text-slate-700 dark:text-slate-300 uppercase tracking-wider">
-                    Key Scientific Findings &amp; Evidence
+                <div className="space-y-2">
+                  <h3 className="text-sm font-semibold text-slate-800 dark:text-slate-200">
+                    Key scientific findings and evidence
                   </h3>
-                  <ul className="text-xs text-slate-600 dark:text-slate-400 list-disc pl-5 space-y-1">
+                  <ul className="text-sm text-slate-600 dark:text-slate-400 list-disc pl-5 space-y-1 max-w-[65ch]">
                     {paper.highlights.map((h, idx) => (
                       <li key={idx}>{h}</li>
                     ))}

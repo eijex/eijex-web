@@ -194,3 +194,25 @@
 .dark .research-note-prose td {
   border-color: var(--color-slate-800);
 }
+
+.research-note-prose > p,
+.research-note-prose > ul,
+.research-note-prose > ol {
+  max-width: 65ch;
+}
+
+.research-note-prose td,
+.research-note-prose th {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

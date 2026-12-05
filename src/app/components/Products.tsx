@@ -41,14 +41,11 @@ export default function Products() {
   return (
     <section id="products" className="bg-white px-6 py-20 dark:bg-slate-900">
       <div className="max-w-5xl mx-auto">
-        <div className="text-center mb-10">
-          <p className="text-sm font-bold text-slate-400 dark:text-slate-500 uppercase tracking-widest mb-2">
-            Open-source stack
-          </p>
-          <h2 className="text-3xl font-bold text-slate-900 dark:text-white">
+        <div className="mb-10 text-center">
+          <h2 className="text-3xl font-extrabold tracking-[-0.03em] text-slate-900 dark:text-white">
             Public tools with explicit responsibility boundaries.
           </h2>
-          <p className="mt-3 text-sm text-slate-500 dark:text-slate-400">
+          <p className="mx-auto mt-3 max-w-[65ch] text-sm text-slate-600 dark:text-slate-300">
             Public software releases are staged independently from permissioned research data.
           </p>
         </div>
@@ -62,11 +59,11 @@ export default function Products() {
             >
               <div className="flex flex-wrap items-center justify-between gap-2 mb-1">
                 <h3 className="font-extrabold text-xl text-slate-900 dark:text-white">{p.name}</h3>
-                <span className={`rounded-full px-2.5 py-1 text-[0.65rem] font-bold uppercase tracking-wide ${statusStyles[p.status]}`}>
+                <span className={`rounded-md px-2.5 py-0.5 text-xs font-semibold ${statusStyles[p.status]}`}>
                   {p.status}
                 </span>
               </div>
-              <p className={`text-sm font-semibold uppercase tracking-wide mb-3 ${accent.tag}`}>
+              <p className={`mb-3 text-sm font-semibold ${accent.tag}`}>
                 {p.tag}
               </p>
               <p className="text-sm text-slate-500 dark:text-slate-400 leading-relaxed mb-5">{p.description}</p>

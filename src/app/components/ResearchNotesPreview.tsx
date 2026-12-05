@@ -10,13 +10,10 @@ export default function ResearchNotesPreview() {
       <div className="mx-auto max-w-6xl">
         <div className="mb-10 flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
           <div className="max-w-3xl">
-            <p className="mb-3 text-xs font-extrabold uppercase tracking-[0.2em] text-teal-700 dark:text-teal-400">
-              Research Notes
-            </p>
-            <h2 className="text-3xl font-extrabold tracking-tight text-slate-950 dark:text-white sm:text-5xl">
+            <h2 className="text-3xl font-extrabold tracking-[-0.03em] text-slate-950 dark:text-white sm:text-5xl">
               The decisions, dead ends, and lessons behind the work.
             </h2>
-            <p className="mt-4 text-base leading-relaxed text-slate-600 dark:text-slate-300">
+            <p className="mt-4 max-w-[65ch] text-base leading-relaxed text-slate-600 dark:text-slate-300">
               Engineering investigations and computational observations from building
               reproducible, evidence-aware bio-design software.
             </p>
