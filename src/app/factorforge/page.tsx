@@ -3,6 +3,7 @@ import Link from "next/link";
 import Nav from "@/app/components/Nav";
 import Footer from "@/app/components/Footer";
 import BenchmarkStats from "@/app/components/factorforge/BenchmarkStats";
+import FactorForgeArchitectureDiagram from "@/app/components/factorforge/FactorForgeArchitectureDiagram";
 import { CURRENT_APP_VERSION, FACTORFORGE_ENGINE_VERSIONS } from "@/app/lib/site-stats";
 
 export const metadata: Metadata = {
@@ -109,6 +110,9 @@ export default function FactorForgePage() {
 }`}</code></pre>
             <p className="mt-4 text-xs leading-relaxed text-slate-500 dark:text-slate-400">The generator flag makes the execution lane auditable in exported JSON and review packages.</p>
           </div>
+        </div>
+        <div className="mx-auto max-w-5xl">
+          <FactorForgeArchitectureDiagram />
         </div>
       </section>
 

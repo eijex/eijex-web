@@ -1,4 +1,5 @@
 import Link from "next/link";
+import PlatformArchitectureDiagram from "./PlatformArchitectureDiagram";
 
 const stepStyles = {
   factorforge: {
@@ -118,6 +119,8 @@ export default function Ecosystem() {
             />
           </ol>
         </div>
+
+        <PlatformArchitectureDiagram />
 
         <div className="mx-auto mt-8 max-w-5xl rounded-3xl bg-slate-100 px-6 py-6 text-center dark:bg-slate-950 sm:px-10">
           <p className="text-base font-bold text-slate-900 dark:text-white">
