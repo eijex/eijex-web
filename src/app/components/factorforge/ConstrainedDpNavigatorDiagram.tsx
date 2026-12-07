@@ -95,8 +95,12 @@ export default function ConstrainedDpNavigatorDiagram() {
               animation: ffDashLoop 1.5s linear infinite;
             }
             .ff-pulse {
-              animation: ffPulseSoft 2.2s ease-in-out infinite;
+              animation: ffPulseSoft 5.2s ease-in-out infinite;
             }
+            .ff-pulse-1 { animation-delay: 0s; }
+            .ff-pulse-2 { animation-delay: 1.3s; }
+            .ff-pulse-3 { animation-delay: 2.6s; }
+            .ff-pulse-4 { animation-delay: 3.9s; }
             .ff-paused .ff-flow-dp,
             .ff-paused .ff-flow-loop,
             .ff-paused .ff-pulse {
@@ -204,30 +208,117 @@ export default function ConstrainedDpNavigatorDiagram() {
                     </circle>
                   )}
 
-                  {/* Re-violation callout */}
-                  <g className="ff-pulse">
+                  {/* 1 -> 2 Alert (Top-Right) */}
+                  <g className="ff-pulse ff-pulse-1">
                     <rect
-                      x="10"
-                      y="26"
-                      width="116"
-                      height="38"
+                      x="288"
+                      y="24"
+                      width="124"
+                      height="36"
+                      rx="8"
+                      className="fill-amber-100 stroke-amber-300 dark:fill-amber-950/90 dark:stroke-amber-700"
+                      strokeWidth="1"
+                    />
+                    <text
+                      x="350"
+                      y="39"
+                      textAnchor="middle"
+                      className="fill-amber-900 text-[9.5px] font-bold dark:fill-amber-200"
+                    >
+                      Motif / splice
+                    </text>
+                    <text
+                      x="350"
+                      y="52"
+                      textAnchor="middle"
+                      className="fill-amber-800 text-[9.5px] font-bold dark:fill-amber-300"
+                    >
+                      violation!
+                    </text>
+                  </g>
+
+                  {/* 2 -> 3 Alert (Bottom-Right) */}
+                  <g className="ff-pulse ff-pulse-2">
+                    <rect
+                      x="294"
+                      y="232"
+                      width="118"
+                      height="36"
+                      rx="8"
+                      className="fill-orange-100 stroke-orange-300 dark:fill-orange-950/90 dark:stroke-orange-700"
+                      strokeWidth="1"
+                    />
+                    <text
+                      x="353"
+                      y="247"
+                      textAnchor="middle"
+                      className="fill-orange-900 text-[9.5px] font-bold dark:fill-orange-200"
+                    >
+                      Local GC / 5&prime;
+                    </text>
+                    <text
+                      x="353"
+                      y="260"
+                      textAnchor="middle"
+                      className="fill-orange-800 text-[9.5px] font-bold dark:fill-orange-300"
+                    >
+                      MFE breaks!
+                    </text>
+                  </g>
+
+                  {/* 3 -> 4 Alert (Bottom-Left) */}
+                  <g className="ff-pulse ff-pulse-3">
+                    <rect
+                      x="8"
+                      y="232"
+                      width="118"
+                      height="36"
                       rx="8"
                       className="fill-rose-100 stroke-rose-300 dark:fill-rose-950/90 dark:stroke-rose-700"
                       strokeWidth="1"
                     />
                     <text
-                      x="68"
-                      y="42"
+                      x="67"
+                      y="247"
                       textAnchor="middle"
-                      className="fill-rose-800 text-[10px] font-bold dark:fill-rose-200"
+                      className="fill-rose-800 text-[9.5px] font-bold dark:fill-rose-200"
+                    >
+                      CAI / repeat
+                    </text>
+                    <text
+                      x="67"
+                      y="260"
+                      textAnchor="middle"
+                      className="fill-rose-700 text-[9.5px] font-bold dark:fill-rose-300"
+                    >
+                      regression!
+                    </text>
+                  </g>
+
+                  {/* 4 -> 1 Alert (Top-Left) */}
+                  <g className="ff-pulse ff-pulse-4">
+                    <rect
+                      x="8"
+                      y="24"
+                      width="124"
+                      height="36"
+                      rx="8"
+                      className="fill-rose-100 stroke-rose-300 dark:fill-rose-950/90 dark:stroke-rose-700"
+                      strokeWidth="1"
+                    />
+                    <text
+                      x="70"
+                      y="39"
+                      textAnchor="middle"
+                      className="fill-rose-800 text-[9.5px] font-bold dark:fill-rose-200"
                     >
                       Forbidden motif
                     </text>
                     <text
-                      x="68"
-                      y="56"
+                      x="70"
+                      y="52"
                       textAnchor="middle"
-                      className="fill-rose-700 text-[10px] font-bold dark:fill-rose-300"
+                      className="fill-rose-700 text-[9.5px] font-bold dark:fill-rose-300"
                     >
                       reappears!
                     </text>
