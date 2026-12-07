@@ -203,7 +203,7 @@ export default function ConstrainedDpNavigatorDiagram() {
                         dur="5.2s"
                         repeatCount="indefinite"
                         keyTimes="0;0.06;0.18;0.94;1"
-                        values="0.75;1;0.38;0.38;0.75"
+                        values="0.88;1;0.78;0.78;0.88"
                       />
                     )}
                     <rect
@@ -212,14 +212,14 @@ export default function ConstrainedDpNavigatorDiagram() {
                       width="124"
                       height="36"
                       rx="8"
-                      className="fill-amber-100 stroke-amber-300 dark:fill-amber-950/90 dark:stroke-amber-700"
-                      strokeWidth="1"
+                      className="fill-amber-100 stroke-amber-400 dark:fill-amber-950/90 dark:stroke-amber-700"
+                      strokeWidth="1.2"
                     />
                     <text
                       x="350"
                       y="39"
                       textAnchor="middle"
-                      className="fill-amber-900 text-[9.5px] font-bold dark:fill-amber-200"
+                      className="fill-amber-950 text-[9.5px] font-bold dark:fill-amber-200"
                     >
                       Motif / splice
                     </text>
@@ -227,7 +227,7 @@ export default function ConstrainedDpNavigatorDiagram() {
                       x="350"
                       y="52"
                       textAnchor="middle"
-                      className="fill-amber-800 text-[9.5px] font-bold dark:fill-amber-300"
+                      className="fill-amber-900 text-[9.5px] font-bold dark:fill-amber-300"
                     >
                       violation!
                     </text>
@@ -241,7 +241,7 @@ export default function ConstrainedDpNavigatorDiagram() {
                         dur="5.2s"
                         repeatCount="indefinite"
                         keyTimes="0;0.16;0.25;0.38;1"
-                        values="0.38;0.38;1;0.38;0.38"
+                        values="0.78;0.78;1;0.78;0.78"
                       />
                     )}
                     <rect
@@ -250,14 +250,14 @@ export default function ConstrainedDpNavigatorDiagram() {
                       width="118"
                       height="36"
                       rx="8"
-                      className="fill-orange-100 stroke-orange-300 dark:fill-orange-950/90 dark:stroke-orange-700"
-                      strokeWidth="1"
+                      className="fill-orange-100 stroke-orange-400 dark:fill-orange-950/90 dark:stroke-orange-700"
+                      strokeWidth="1.2"
                     />
                     <text
                       x="353"
                       y="247"
                       textAnchor="middle"
-                      className="fill-orange-900 text-[9.5px] font-bold dark:fill-orange-200"
+                      className="fill-orange-950 text-[9.5px] font-bold dark:fill-orange-200"
                     >
                       Local GC / 5&prime;
                     </text>
@@ -265,7 +265,7 @@ export default function ConstrainedDpNavigatorDiagram() {
                       x="353"
                       y="260"
                       textAnchor="middle"
-                      className="fill-orange-800 text-[9.5px] font-bold dark:fill-orange-300"
+                      className="fill-orange-900 text-[9.5px] font-bold dark:fill-orange-300"
                     >
                       MFE breaks!
                     </text>
@@ -279,7 +279,7 @@ export default function ConstrainedDpNavigatorDiagram() {
                         dur="5.2s"
                         repeatCount="indefinite"
                         keyTimes="0;0.43;0.53;0.66;1"
-                        values="0.38;0.38;1;0.38;0.38"
+                        values="0.78;0.78;1;0.78;0.78"
                       />
                     )}
                     <rect
@@ -288,14 +288,14 @@ export default function ConstrainedDpNavigatorDiagram() {
                       width="118"
                       height="36"
                       rx="8"
-                      className="fill-rose-100 stroke-rose-300 dark:fill-rose-950/90 dark:stroke-rose-700"
-                      strokeWidth="1"
+                      className="fill-rose-100 stroke-rose-400 dark:fill-rose-950/90 dark:stroke-rose-700"
+                      strokeWidth="1.2"
                     />
                     <text
                       x="67"
                       y="247"
                       textAnchor="middle"
-                      className="fill-rose-800 text-[9.5px] font-bold dark:fill-rose-200"
+                      className="fill-rose-950 text-[9.5px] font-bold dark:fill-rose-200"
                     >
                       CAI / repeat
                     </text>
@@ -303,7 +303,7 @@ export default function ConstrainedDpNavigatorDiagram() {
                       x="67"
                       y="260"
                       textAnchor="middle"
-                      className="fill-rose-700 text-[9.5px] font-bold dark:fill-rose-300"
+                      className="fill-rose-900 text-[9.5px] font-bold dark:fill-rose-300"
                     >
                       regression!
                     </text>
@@ -317,7 +317,7 @@ export default function ConstrainedDpNavigatorDiagram() {
                         dur="5.2s"
                         repeatCount="indefinite"
                         keyTimes="0;0.62;0.72;0.86;1"
-                        values="0.38;0.38;1;0.38;0.38"
+                        values="0.78;0.78;1;0.78;0.78"
                       />
                     )}
                     <rect
@@ -326,14 +326,14 @@ export default function ConstrainedDpNavigatorDiagram() {
                       width="124"
                       height="36"
                       rx="8"
-                      className="fill-rose-100 stroke-rose-300 dark:fill-rose-950/90 dark:stroke-rose-700"
-                      strokeWidth="1"
+                      className="fill-rose-100 stroke-rose-400 dark:fill-rose-950/90 dark:stroke-rose-700"
+                      strokeWidth="1.2"
                     />
                     <text
                       x="70"
                       y="39"
                       textAnchor="middle"
-                      className="fill-rose-800 text-[9.5px] font-bold dark:fill-rose-200"
+                      className="fill-rose-950 text-[9.5px] font-bold dark:fill-rose-200"
                     >
                       Forbidden motif
                     </text>
@@ -341,7 +341,7 @@ export default function ConstrainedDpNavigatorDiagram() {
                       x="70"
                       y="52"
                       textAnchor="middle"
-                      className="fill-rose-700 text-[9.5px] font-bold dark:fill-rose-300"
+                      className="fill-rose-900 text-[9.5px] font-bold dark:fill-rose-300"
                     >
                       reappears!
                     </text>
@@ -528,22 +528,22 @@ export default function ConstrainedDpNavigatorDiagram() {
                         dur="3.4s"
                         repeatCount="indefinite"
                         keyTimes="0;0.18;0.34;0.54;1"
-                        values="0.4;0.4;1;0.4;0.4"
+                        values="0.78;0.78;1;0.78;0.78"
                       />
                     )}
                     <text
                       x="245"
                       y="30"
                       textAnchor="middle"
-                      className="fill-slate-700 text-[10.5px] font-bold dark:fill-slate-200"
+                      className="fill-slate-900 text-[10.5px] font-bold dark:fill-slate-200"
                     >
                       Global GC% &amp; 45-nt Initiation GC Band (In-DP Hard)
                     </text>
                     <path
                       d="M 195 36 Q 175 48 165 65"
                       fill="none"
-                      stroke="#64748b"
-                      strokeWidth="1"
+                      stroke="#475569"
+                      strokeWidth="1.2"
                     />
                   </g>
 
@@ -691,7 +691,7 @@ export default function ConstrainedDpNavigatorDiagram() {
                         dur="3.4s"
                         repeatCount="indefinite"
                         keyTimes="0;0.78;0.90;0.99;1"
-                        values="0.45;0.45;1;0.85;0.45"
+                        values="0.80;0.80;1;0.90;0.80"
                       />
                     )}
                     <line
@@ -709,16 +709,16 @@ export default function ConstrainedDpNavigatorDiagram() {
                       width="74"
                       height="60"
                       rx="10"
-                      className="fill-white stroke-teal-600 dark:fill-slate-900 dark:stroke-teal-500"
-                      strokeWidth="1.5"
+                      className="fill-white stroke-teal-700 dark:fill-slate-900 dark:stroke-teal-500"
+                      strokeWidth="1.6"
                     />
-                    <text x="497" y="138" textAnchor="middle" className="fill-teal-800 text-[9.5px] font-extrabold dark:fill-teal-300">
+                    <text x="497" y="138" textAnchor="middle" className="fill-teal-900 text-[9.5px] font-extrabold dark:fill-teal-300">
                       Post-DP QC
                     </text>
-                    <text x="497" y="152" textAnchor="middle" className="fill-slate-600 text-[8.5px] dark:fill-slate-300">
+                    <text x="497" y="152" textAnchor="middle" className="fill-slate-800 text-[8.5px] font-medium dark:fill-slate-300">
                       60-nt 5&prime; MFE
                     </text>
-                    <text x="497" y="165" textAnchor="middle" className="fill-slate-600 text-[8.5px] dark:fill-slate-300">
+                    <text x="497" y="165" textAnchor="middle" className="fill-slate-800 text-[8.5px] font-medium dark:fill-slate-300">
                       50-bp GC
                     </text>
                   </g>
@@ -731,13 +731,13 @@ export default function ConstrainedDpNavigatorDiagram() {
                         dur="3.4s"
                         repeatCount="indefinite"
                         keyTimes="0;0.60;0.74;0.90;1"
-                        values="0.4;0.4;1;0.4;0.4"
+                        values="0.78;0.78;1;0.78;0.78"
                       />
                     )}
-                    <text x="436" y="48" textAnchor="middle" className="fill-teal-800 text-[10.5px] font-bold dark:fill-teal-300">
+                    <text x="436" y="48" textAnchor="middle" className="fill-teal-900 text-[10.5px] font-bold dark:fill-teal-300">
                       Global Optimal Path (DP)
                     </text>
-                    <path d="M 412 54 L 386 130" fill="none" stroke="#0d9488" strokeWidth="1.2" />
+                    <path d="M 412 54 L 386 130" fill="none" stroke="#0f766e" strokeWidth="1.3" />
                   </g>
 
                   {/* Bottom-left Pruned callout: lights up as dot passes first pruned edges (t ~ 0.14) */}
@@ -748,16 +748,16 @@ export default function ConstrainedDpNavigatorDiagram() {
                         dur="3.4s"
                         repeatCount="indefinite"
                         keyTimes="0;0.14;0.32;0.94;1"
-                        values="0.6;1;0.4;0.4;0.6"
+                        values="0.86;1;0.78;0.78;0.86"
                       />
                     )}
-                    <text x="115" y="268" textAnchor="middle" className="fill-rose-700 text-[10px] font-bold dark:fill-rose-300">
+                    <text x="115" y="268" textAnchor="middle" className="fill-rose-800 text-[10px] font-bold dark:fill-rose-300">
                       Type IIS &amp; &ge;6-nt Homopolymers
                     </text>
-                    <text x="115" y="282" textAnchor="middle" className="fill-slate-600 text-[9.5px] dark:fill-slate-400">
+                    <text x="115" y="282" textAnchor="middle" className="fill-slate-700 text-[9.5px] font-medium dark:fill-slate-400">
                       (Automaton-pruned before search)
                     </text>
-                    <path d="M 145 256 Q 162 232 168 209" fill="none" stroke="#e11d48" strokeWidth="1.1" />
+                    <path d="M 145 256 Q 162 232 168 209" fill="none" stroke="#e11d48" strokeWidth="1.2" />
                   </g>
 
                   {/* Bottom-right Experimental 3DP callout: lights up right as dot hits node (284, 180) (t ~ 0.58) */}
@@ -768,14 +768,14 @@ export default function ConstrainedDpNavigatorDiagram() {
                         dur="3.4s"
                         repeatCount="indefinite"
                         keyTimes="0;0.44;0.58;0.74;1"
-                        values="0.4;0.4;1;0.4;0.4"
+                        values="0.78;0.78;1;0.78;0.78"
                       />
                     )}
                     <path
                       d="M 332 266 Q 294 252 286 190"
                       fill="none"
                       stroke="#7c3aed"
-                      strokeWidth="1.5"
+                      strokeWidth="1.6"
                       strokeDasharray="3 3"
                       markerEnd="url(#ff-arrow-slate)"
                     />
@@ -785,13 +785,13 @@ export default function ConstrainedDpNavigatorDiagram() {
                       width="196"
                       height="42"
                       rx="10"
-                      className="fill-purple-50 stroke-purple-300 dark:fill-purple-950/50 dark:stroke-purple-800"
-                      strokeWidth="1.2"
+                      className="fill-purple-100/90 stroke-purple-400 dark:fill-purple-950/60 dark:stroke-purple-700"
+                      strokeWidth="1.3"
                     />
-                    <text x="432" y="263" textAnchor="middle" className="fill-purple-800 text-[10px] font-bold dark:fill-purple-200">
+                    <text x="432" y="263" textAnchor="middle" className="fill-purple-950 text-[10px] font-bold dark:fill-purple-200">
                       Optional Experimental 3DP
                     </text>
-                    <text x="432" y="278" textAnchor="middle" className="fill-slate-600 text-[9px] dark:fill-slate-300">
+                    <text x="432" y="278" textAnchor="middle" className="fill-slate-800 text-[9px] font-medium dark:fill-slate-300">
                       PDB/mmCIF reviewed position pacing
                     </text>
                   </g>
