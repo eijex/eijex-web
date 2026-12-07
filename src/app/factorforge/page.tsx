@@ -3,6 +3,7 @@ import Link from "next/link";
 import Nav from "@/app/components/Nav";
 import Footer from "@/app/components/Footer";
 import BenchmarkStats from "@/app/components/factorforge/BenchmarkStats";
+import ConstrainedDpNavigatorDiagram from "@/app/components/factorforge/ConstrainedDpNavigatorDiagram";
 import FactorForgeArchitectureDiagram from "@/app/components/factorforge/FactorForgeArchitectureDiagram";
 import { CURRENT_APP_VERSION, FACTORFORGE_ENGINE_VERSIONS } from "@/app/lib/site-stats";
 
@@ -28,6 +29,7 @@ export default function FactorForgePage() {
       </section>
 
       <BenchmarkStats />
+      <ConstrainedDpNavigatorDiagram />
       <section className="border-b border-slate-200 px-6 py-14 dark:border-slate-800">
         <div className="mx-auto max-w-5xl">
           <h2 className="text-2xl font-bold">Choose 1DP or experimental structure-conditioned 3DP.</h2>
