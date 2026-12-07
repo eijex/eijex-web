@@ -1,6 +1,7 @@
 import {
   HISTORICAL_MEAN_CAI,
   HISTORICAL_CDS_COUNT,
+  HISTORICAL_CAPTION,
   NATIVE_REFERENCE_MEAN_CAI,
   NATIVE_REFERENCE_CDS_COUNT,
 } from "../../lib/site-stats";
@@ -48,6 +49,9 @@ export default function BenchmarkStats() {
           ))}
         </div>
         <BenchmarkChart />
+        <p className="mt-4 font-mono text-xs leading-relaxed text-slate-500 dark:text-slate-400">
+          {HISTORICAL_CAPTION} (n={HISTORICAL_CDS_COUNT} CDS). In-silico benchmark only; wet-lab biological validation pending.
+        </p>
       </div>
     </section>
   );

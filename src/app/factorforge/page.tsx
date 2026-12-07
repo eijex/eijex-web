@@ -28,8 +28,8 @@ export default function FactorForgePage() {
         </div>
       </section>
 
-      <BenchmarkStats />
       <ConstrainedDpNavigatorDiagram />
+      <BenchmarkStats />
       <section className="border-b border-slate-200 px-6 py-14 dark:border-slate-800">
         <div className="mx-auto max-w-5xl">
           <h2 className="text-2xl font-bold">Choose 1DP or experimental structure-conditioned 3DP.</h2>
@@ -74,7 +74,7 @@ export default function FactorForgePage() {
             </table>
           </div>
           <p className="mt-4 text-xs leading-relaxed text-slate-500 dark:text-slate-400">
-            FactorForge v3.5.5 retains the versioned sequence-policy workflow and SOP Builder, improves standalone packaging and optional persistence configuration, and keeps stable DP v2 as the default. Product and engine versions remain independent; DP v2.1.1, discovery-slate, and sLLM results are computational evidence and do not establish biological performance.
+            FactorForge {CURRENT_APP_VERSION} retains the versioned sequence-policy workflow and SOP Builder, improves standalone packaging and optional persistence configuration, and keeps stable DP v2 as the default. Product and engine versions remain independent; DP v2.1.1, discovery-slate, and sLLM results are computational evidence and do not establish biological performance.
           </p>
         </div>
       </section>
