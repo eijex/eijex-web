@@ -82,10 +82,6 @@ export default function ConstrainedDpNavigatorDiagram() {
               from { stroke-dashoffset: 28; }
               to { stroke-dashoffset: 0; }
             }
-            @keyframes ffPulseSoft {
-              0%, 100% { opacity: 0.45; }
-              50% { opacity: 1; }
-            }
             .ff-flow-dp {
               stroke-dasharray: 10 8;
               animation: ffDashForward 1.6s linear infinite;
@@ -94,31 +90,13 @@ export default function ConstrainedDpNavigatorDiagram() {
               stroke-dasharray: 8 6;
               animation: ffDashLoop 1.5s linear infinite;
             }
-            .ff-pulse {
-              animation: ffPulseSoft 5.2s ease-in-out infinite;
-            }
-            .ff-pulse-1 { animation-delay: 0s; }
-            .ff-pulse-2 { animation-delay: 1.3s; }
-            .ff-pulse-3 { animation-delay: 2.6s; }
-            .ff-pulse-4 { animation-delay: 3.9s; }
-            .ff-dp-pulse {
-              animation: ffPulseSoft 3.4s ease-in-out infinite;
-            }
-            .ff-dp-1 { animation-delay: 0s; }
-            .ff-dp-2 { animation-delay: 0.85s; }
-            .ff-dp-3 { animation-delay: 1.7s; }
-            .ff-dp-4 { animation-delay: 2.55s; }
             .ff-paused .ff-flow-dp,
-            .ff-paused .ff-flow-loop,
-            .ff-paused .ff-pulse,
-            .ff-paused .ff-dp-pulse {
+            .ff-paused .ff-flow-loop {
               animation-play-state: paused;
             }
             @media (prefers-reduced-motion: reduce) {
               .ff-flow-dp,
-              .ff-flow-loop,
-              .ff-pulse,
-              .ff-dp-pulse {
+              .ff-flow-loop {
                 animation: none !important;
               }
             }
@@ -217,8 +195,17 @@ export default function ConstrainedDpNavigatorDiagram() {
                     </circle>
                   )}
 
-                  {/* 1 -> 2 Alert (Top-Right) */}
-                  <g className="ff-pulse ff-pulse-1">
+                  {/* 1 -> 2 Alert (Top-Right): lights up as dot passes 1->2 arc (t ~ 0.06) */}
+                  <g opacity="1">
+                    {playing && (
+                      <animate
+                        attributeName="opacity"
+                        dur="5.2s"
+                        repeatCount="indefinite"
+                        keyTimes="0;0.06;0.18;0.94;1"
+                        values="0.75;1;0.38;0.38;0.75"
+                      />
+                    )}
                     <rect
                       x="288"
                       y="24"
@@ -246,8 +233,17 @@ export default function ConstrainedDpNavigatorDiagram() {
                     </text>
                   </g>
 
-                  {/* 2 -> 3 Alert (Bottom-Right) */}
-                  <g className="ff-pulse ff-pulse-2">
+                  {/* 2 -> 3 Alert (Bottom-Right): lights up as dot passes 2->3 arc (t ~ 0.25) */}
+                  <g opacity="1">
+                    {playing && (
+                      <animate
+                        attributeName="opacity"
+                        dur="5.2s"
+                        repeatCount="indefinite"
+                        keyTimes="0;0.16;0.25;0.38;1"
+                        values="0.38;0.38;1;0.38;0.38"
+                      />
+                    )}
                     <rect
                       x="294"
                       y="232"
@@ -275,8 +271,17 @@ export default function ConstrainedDpNavigatorDiagram() {
                     </text>
                   </g>
 
-                  {/* 3 -> 4 Alert (Bottom-Left) */}
-                  <g className="ff-pulse ff-pulse-3">
+                  {/* 3 -> 4 Alert (Bottom-Left): lights up as dot passes 3->4 arc (t ~ 0.53) */}
+                  <g opacity="1">
+                    {playing && (
+                      <animate
+                        attributeName="opacity"
+                        dur="5.2s"
+                        repeatCount="indefinite"
+                        keyTimes="0;0.43;0.53;0.66;1"
+                        values="0.38;0.38;1;0.38;0.38"
+                      />
+                    )}
                     <rect
                       x="8"
                       y="232"
@@ -304,8 +309,17 @@ export default function ConstrainedDpNavigatorDiagram() {
                     </text>
                   </g>
 
-                  {/* 4 -> 1 Alert (Top-Left) */}
-                  <g className="ff-pulse ff-pulse-4">
+                  {/* 4 -> 1 Alert (Top-Left): lights up as dot passes 4->1 arc (t ~ 0.72) */}
+                  <g opacity="1">
+                    {playing && (
+                      <animate
+                        attributeName="opacity"
+                        dur="5.2s"
+                        repeatCount="indefinite"
+                        keyTimes="0;0.62;0.72;0.86;1"
+                        values="0.38;0.38;1;0.38;0.38"
+                      />
+                    )}
                     <rect
                       x="8"
                       y="24"
@@ -506,8 +520,17 @@ export default function ConstrainedDpNavigatorDiagram() {
                     strokeWidth="1.2"
                   />
 
-                  {/* Top corridor label (Stage 2 pulse) */}
-                  <g className="ff-dp-pulse ff-dp-2">
+                  {/* Top corridor label: lights up as dot traverses initiation/GC corridor (t ~ 0.34) */}
+                  <g opacity="1">
+                    {playing && (
+                      <animate
+                        attributeName="opacity"
+                        dur="3.4s"
+                        repeatCount="indefinite"
+                        keyTimes="0;0.18;0.34;0.54;1"
+                        values="0.4;0.4;1;0.4;0.4"
+                      />
+                    )}
                     <text
                       x="245"
                       y="30"
@@ -660,8 +683,17 @@ export default function ConstrainedDpNavigatorDiagram() {
                     AA N
                   </text>
 
-                  {/* Arrow to Post-DP QC pill (Stage 4 pulse) */}
-                  <g className="ff-dp-pulse ff-dp-4">
+                  {/* Arrow to Post-DP QC pill: lights up as dot reaches AA N -> Post-DP QC (t ~ 0.90) */}
+                  <g opacity="1">
+                    {playing && (
+                      <animate
+                        attributeName="opacity"
+                        dur="3.4s"
+                        repeatCount="indefinite"
+                        keyTimes="0;0.78;0.90;0.99;1"
+                        values="0.45;0.45;1;0.85;0.45"
+                      />
+                    )}
                     <line
                       x1="440"
                       y1="150"
@@ -691,16 +723,34 @@ export default function ConstrainedDpNavigatorDiagram() {
                     </text>
                   </g>
 
-                  {/* Global Optimal Path callout (Stage 3 pulse) */}
-                  <g className="ff-dp-pulse ff-dp-3">
+                  {/* Global Optimal Path callout: lights up as dot passes right segment (t ~ 0.74) */}
+                  <g opacity="1">
+                    {playing && (
+                      <animate
+                        attributeName="opacity"
+                        dur="3.4s"
+                        repeatCount="indefinite"
+                        keyTimes="0;0.60;0.74;0.90;1"
+                        values="0.4;0.4;1;0.4;0.4"
+                      />
+                    )}
                     <text x="436" y="48" textAnchor="middle" className="fill-teal-800 text-[10.5px] font-bold dark:fill-teal-300">
                       Global Optimal Path (DP)
                     </text>
                     <path d="M 412 54 L 386 130" fill="none" stroke="#0d9488" strokeWidth="1.2" />
                   </g>
 
-                  {/* Bottom-left Pruned callout (Stage 1 pulse) */}
-                  <g className="ff-dp-pulse ff-dp-1">
+                  {/* Bottom-left Pruned callout: lights up as dot passes first pruned edges (t ~ 0.14) */}
+                  <g opacity="1">
+                    {playing && (
+                      <animate
+                        attributeName="opacity"
+                        dur="3.4s"
+                        repeatCount="indefinite"
+                        keyTimes="0;0.14;0.32;0.94;1"
+                        values="0.6;1;0.4;0.4;0.6"
+                      />
+                    )}
                     <text x="115" y="268" textAnchor="middle" className="fill-rose-700 text-[10px] font-bold dark:fill-rose-300">
                       Type IIS &amp; &ge;6-nt Homopolymers
                     </text>
@@ -710,8 +760,17 @@ export default function ConstrainedDpNavigatorDiagram() {
                     <path d="M 145 256 Q 162 232 168 209" fill="none" stroke="#e11d48" strokeWidth="1.1" />
                   </g>
 
-                  {/* Bottom-right Experimental 3DP callout pointing accurately to middle teal node (284, 180) (Stage 3 pulse) */}
-                  <g className="ff-dp-pulse ff-dp-3">
+                  {/* Bottom-right Experimental 3DP callout: lights up right as dot hits node (284, 180) (t ~ 0.58) */}
+                  <g opacity="1">
+                    {playing && (
+                      <animate
+                        attributeName="opacity"
+                        dur="3.4s"
+                        repeatCount="indefinite"
+                        keyTimes="0;0.44;0.58;0.74;1"
+                        values="0.4;0.4;1;0.4;0.4"
+                      />
+                    )}
                     <path
                       d="M 332 266 Q 294 252 286 190"
                       fill="none"
