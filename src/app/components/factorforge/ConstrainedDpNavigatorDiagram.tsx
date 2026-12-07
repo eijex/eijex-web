@@ -101,15 +101,24 @@ export default function ConstrainedDpNavigatorDiagram() {
             .ff-pulse-2 { animation-delay: 1.3s; }
             .ff-pulse-3 { animation-delay: 2.6s; }
             .ff-pulse-4 { animation-delay: 3.9s; }
+            .ff-dp-pulse {
+              animation: ffPulseSoft 3.4s ease-in-out infinite;
+            }
+            .ff-dp-1 { animation-delay: 0s; }
+            .ff-dp-2 { animation-delay: 0.85s; }
+            .ff-dp-3 { animation-delay: 1.7s; }
+            .ff-dp-4 { animation-delay: 2.55s; }
             .ff-paused .ff-flow-dp,
             .ff-paused .ff-flow-loop,
-            .ff-paused .ff-pulse {
+            .ff-paused .ff-pulse,
+            .ff-paused .ff-dp-pulse {
               animation-play-state: paused;
             }
             @media (prefers-reduced-motion: reduce) {
               .ff-flow-dp,
               .ff-flow-loop,
-              .ff-pulse {
+              .ff-pulse,
+              .ff-dp-pulse {
                 animation: none !important;
               }
             }
@@ -497,21 +506,23 @@ export default function ConstrainedDpNavigatorDiagram() {
                     strokeWidth="1.2"
                   />
 
-                  {/* Top corridor label */}
-                  <text
-                    x="245"
-                    y="30"
-                    textAnchor="middle"
-                    className="fill-slate-700 text-[10.5px] font-bold dark:fill-slate-200"
-                  >
-                    Global GC% &amp; 45-nt Initiation GC Band (In-DP Hard)
-                  </text>
-                  <path
-                    d="M 195 36 Q 175 48 165 65"
-                    fill="none"
-                    stroke="#64748b"
-                    strokeWidth="1"
-                  />
+                  {/* Top corridor label (Stage 2 pulse) */}
+                  <g className="ff-dp-pulse ff-dp-2">
+                    <text
+                      x="245"
+                      y="30"
+                      textAnchor="middle"
+                      className="fill-slate-700 text-[10.5px] font-bold dark:fill-slate-200"
+                    >
+                      Global GC% &amp; 45-nt Initiation GC Band (In-DP Hard)
+                    </text>
+                    <path
+                      d="M 195 36 Q 175 48 165 65"
+                      fill="none"
+                      stroke="#64748b"
+                      strokeWidth="1"
+                    />
+                  </g>
 
                   {/* Background synonymous DAG edges */}
                   <g stroke="#94a3b8" strokeWidth="1.2" strokeOpacity="0.55" fill="none">
@@ -649,74 +660,82 @@ export default function ConstrainedDpNavigatorDiagram() {
                     AA N
                   </text>
 
-                  {/* Arrow to Post-DP QC pill */}
-                  <line
-                    x1="440"
-                    y1="150"
-                    x2="458"
-                    y2="150"
-                    stroke="#0d9488"
-                    strokeWidth="2"
-                    markerEnd="url(#ff-arrow-teal)"
-                  />
-                  <rect
-                    x="460"
-                    y="120"
-                    width="74"
-                    height="60"
-                    rx="10"
-                    className="fill-white stroke-teal-600 dark:fill-slate-900 dark:stroke-teal-500"
-                    strokeWidth="1.5"
-                  />
-                  <text x="497" y="138" textAnchor="middle" className="fill-teal-800 text-[9.5px] font-extrabold dark:fill-teal-300">
-                    Post-DP QC
-                  </text>
-                  <text x="497" y="152" textAnchor="middle" className="fill-slate-600 text-[8.5px] dark:fill-slate-300">
-                    60-nt 5&prime; MFE
-                  </text>
-                  <text x="497" y="165" textAnchor="middle" className="fill-slate-600 text-[8.5px] dark:fill-slate-300">
-                    50-bp GC
-                  </text>
+                  {/* Arrow to Post-DP QC pill (Stage 4 pulse) */}
+                  <g className="ff-dp-pulse ff-dp-4">
+                    <line
+                      x1="440"
+                      y1="150"
+                      x2="458"
+                      y2="150"
+                      stroke="#0d9488"
+                      strokeWidth="2"
+                      markerEnd="url(#ff-arrow-teal)"
+                    />
+                    <rect
+                      x="460"
+                      y="120"
+                      width="74"
+                      height="60"
+                      rx="10"
+                      className="fill-white stroke-teal-600 dark:fill-slate-900 dark:stroke-teal-500"
+                      strokeWidth="1.5"
+                    />
+                    <text x="497" y="138" textAnchor="middle" className="fill-teal-800 text-[9.5px] font-extrabold dark:fill-teal-300">
+                      Post-DP QC
+                    </text>
+                    <text x="497" y="152" textAnchor="middle" className="fill-slate-600 text-[8.5px] dark:fill-slate-300">
+                      60-nt 5&prime; MFE
+                    </text>
+                    <text x="497" y="165" textAnchor="middle" className="fill-slate-600 text-[8.5px] dark:fill-slate-300">
+                      50-bp GC
+                    </text>
+                  </g>
 
-                  {/* Global Optimal Path callout */}
-                  <text x="436" y="48" textAnchor="middle" className="fill-teal-800 text-[10.5px] font-bold dark:fill-teal-300">
-                    Global Optimal Path (DP)
-                  </text>
-                  <path d="M 412 54 L 386 130" fill="none" stroke="#0d9488" strokeWidth="1.2" />
+                  {/* Global Optimal Path callout (Stage 3 pulse) */}
+                  <g className="ff-dp-pulse ff-dp-3">
+                    <text x="436" y="48" textAnchor="middle" className="fill-teal-800 text-[10.5px] font-bold dark:fill-teal-300">
+                      Global Optimal Path (DP)
+                    </text>
+                    <path d="M 412 54 L 386 130" fill="none" stroke="#0d9488" strokeWidth="1.2" />
+                  </g>
 
-                  {/* Bottom-left Pruned callout */}
-                  <text x="115" y="268" textAnchor="middle" className="fill-rose-700 text-[10px] font-bold dark:fill-rose-300">
-                    Type IIS &amp; &ge;6-nt Homopolymers
-                  </text>
-                  <text x="115" y="282" textAnchor="middle" className="fill-slate-600 text-[9.5px] dark:fill-slate-400">
-                    (Automaton-pruned before search)
-                  </text>
-                  <path d="M 145 256 Q 162 232 168 209" fill="none" stroke="#e11d48" strokeWidth="1.1" />
+                  {/* Bottom-left Pruned callout (Stage 1 pulse) */}
+                  <g className="ff-dp-pulse ff-dp-1">
+                    <text x="115" y="268" textAnchor="middle" className="fill-rose-700 text-[10px] font-bold dark:fill-rose-300">
+                      Type IIS &amp; &ge;6-nt Homopolymers
+                    </text>
+                    <text x="115" y="282" textAnchor="middle" className="fill-slate-600 text-[9.5px] dark:fill-slate-400">
+                      (Automaton-pruned before search)
+                    </text>
+                    <path d="M 145 256 Q 162 232 168 209" fill="none" stroke="#e11d48" strokeWidth="1.1" />
+                  </g>
 
-                  {/* Bottom-right Experimental 3DP callout pointing accurately to middle teal node (284, 180) */}
-                  <path
-                    d="M 332 266 Q 294 252 286 190"
-                    fill="none"
-                    stroke="#7c3aed"
-                    strokeWidth="1.5"
-                    strokeDasharray="3 3"
-                    markerEnd="url(#ff-arrow-slate)"
-                  />
-                  <rect
-                    x="334"
-                    y="246"
-                    width="196"
-                    height="42"
-                    rx="10"
-                    className="fill-purple-50 stroke-purple-300 dark:fill-purple-950/50 dark:stroke-purple-800"
-                    strokeWidth="1.2"
-                  />
-                  <text x="432" y="263" textAnchor="middle" className="fill-purple-800 text-[10px] font-bold dark:fill-purple-200">
-                    Optional Experimental 3DP
-                  </text>
-                  <text x="432" y="278" textAnchor="middle" className="fill-slate-600 text-[9px] dark:fill-slate-300">
-                    PDB/mmCIF reviewed position pacing
-                  </text>
+                  {/* Bottom-right Experimental 3DP callout pointing accurately to middle teal node (284, 180) (Stage 3 pulse) */}
+                  <g className="ff-dp-pulse ff-dp-3">
+                    <path
+                      d="M 332 266 Q 294 252 286 190"
+                      fill="none"
+                      stroke="#7c3aed"
+                      strokeWidth="1.5"
+                      strokeDasharray="3 3"
+                      markerEnd="url(#ff-arrow-slate)"
+                    />
+                    <rect
+                      x="334"
+                      y="246"
+                      width="196"
+                      height="42"
+                      rx="10"
+                      className="fill-purple-50 stroke-purple-300 dark:fill-purple-950/50 dark:stroke-purple-800"
+                      strokeWidth="1.2"
+                    />
+                    <text x="432" y="263" textAnchor="middle" className="fill-purple-800 text-[10px] font-bold dark:fill-purple-200">
+                      Optional Experimental 3DP
+                    </text>
+                    <text x="432" y="278" textAnchor="middle" className="fill-slate-600 text-[9px] dark:fill-slate-300">
+                      PDB/mmCIF reviewed position pacing
+                    </text>
+                  </g>
                 </svg>
 
                 <p className="mt-auto pt-2 text-center text-xs font-semibold text-teal-800 dark:text-teal-300">
