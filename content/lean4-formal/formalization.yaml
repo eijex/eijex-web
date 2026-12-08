@@ -1,0 +1,201 @@
+# Local metadata schema inspired by google-deepmind/formal-papers
+schema_version: "1.0.0"
+package: "FactorForgeFormal"
+lean_toolchain: "leanprover/lean4:v4.36.0"
+source_manifest_ref: "source_manifest.json"
+bundle_sha256: "171513415d0912791a64d243e842c99c371a10305085a4ee270662230523db5e"
+audit_output_file: "audit_axioms.txt"
+audit_output_sha256: "49a7362908ea6c76e50b071c487fc13f7827fd120be1fae78c98ff2582df0a09"
+translation_notes_ref: "TRANSLATION_NOTES.md"
+
+verification_summary:
+  lean_module_count: 14
+  proved_theorem_count: 20
+  executable_witness_count: 14
+  total_audited_declarations: 34
+  sorry_count: 0
+  custom_axioms: []
+  megatheorems: []
+  allowed_standard_axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+
+epistemic_boundary:
+  corpus_classification: "UNVERIFIED_PUBLIC_CORPUS"
+  biological_validation: "NOT_AVAILABLE"
+  kernel_verifies:
+    - "Logical soundness of all 20 theorems and 14 witnesses with respect to the locked Spec/ definitions"
+    - "Exact tropical semiring laws, Aho-Corasick-style transition safety, 64-codon genetic code partition, DP soundness/completeness/global optimality, GC envelope pruning admissibility, TASEP ramp bounds, zero-weight parity, lexicographic tie-breaking total order, and integer-quantization margin exactness"
+  kernel_does_not_verify:
+    - "Semantic equivalence of the Lean 4 Spec/ to external Python runtime code (dp_v2.py / dp_v2_1_1.py)"
+    - "Wet-lab protein expression, yield, folding, synthesis acceptance, or clinical/regulatory efficacy"
+    - "A bound on IEEE-754 runtime error; approxScoreExactness assumes an integer error bound"
+
+modules:
+  - path: "Spec/Tropical.lean"
+    group: "Locked Spec (Spec/)"
+    lines: 81
+    sha256: "6ff1110171e92d27095612aa0825672a67c24838e41f34fafec6905b5f2190cb"
+  - path: "Spec/Automaton.lean"
+    group: "Locked Spec (Spec/)"
+    lines: 100
+    sha256: "d77931d4316d8f828c701c543e724a07d890b0fa3a84d47b73f55159d512287f"
+  - path: "Spec/GeneticCode.lean"
+    group: "Locked Spec (Spec/)"
+    lines: 84
+    sha256: "455481fd6ccf512a97fe4d8c6542726c506df4c8d7cdd2a1e5ef072f7867062e"
+  - path: "Spec/ExactDP.lean"
+    group: "Locked Spec (Spec/)"
+    lines: 309
+    sha256: "49fb19584a583b685fe4e090e3d695baf52e787a0e276387e17502f09a23a696"
+  - path: "Spec/KineticAndParity.lean"
+    group: "Locked Spec (Spec/)"
+    lines: 125
+    sha256: "9ca384ebe7c0c129c6e98736371461e2e56a73998edae44871306d5b2f6344b8"
+  - path: "Spec.lean"
+    group: "Locked Spec (Spec/)"
+    lines: 9
+    sha256: "ee8f279081d3e60703209113eb13d5ac1cf36698fab5437fd8b862335ffeb0ab"
+  - path: "Proofs/Tropical.lean"
+    group: "Kernel Proofs (Proofs/)"
+    lines: 116
+    sha256: "b98b54a00e034ecbdafae5681aa3a7a1f8e2ad9c13db636a306f8a97c6a26027"
+  - path: "Proofs/Automaton.lean"
+    group: "Kernel Proofs (Proofs/)"
+    lines: 83
+    sha256: "adf385b5cda37fe8c1c708905814a063f47549d2644656bb0ca0cdfce8f7db8a"
+  - path: "Proofs/GeneticCode.lean"
+    group: "Kernel Proofs (Proofs/)"
+    lines: 57
+    sha256: "3adc1534e3c4f17ff84c82eae698e3d012340c78ba63ffce00e2aba9cacc8712"
+  - path: "Proofs/ExactDP.lean"
+    group: "Kernel Proofs (Proofs/)"
+    lines: 1225
+    sha256: "91a86c4cfa167206b9e7dc41e3402f88a0d5e17daec65c59ebf9a3fdda0b6880"
+  - path: "Proofs/KineticAndParity.lean"
+    group: "Kernel Proofs (Proofs/)"
+    lines: 237
+    sha256: "fe25a6d0e4151249c5124b6f3a814664e1dcba35fe2492792d5457a2d079642d"
+  - path: "FactorForgeFormal.lean"
+    group: "Package Root, Witnesses & Audit"
+    lines: 12
+    sha256: "b6e97d7b35f6a0e0cbf44d0e812b7723e9ce6ee39d7b3b7e535b5afb40b558f9"
+  - path: "Witnesses.lean"
+    group: "Package Root, Witnesses & Audit"
+    lines: 263
+    sha256: "99f1151f9d2106772ef182f23956fa5d7a94f39d1f363e5d634e807731e67252"
+  - path: "Audit.lean"
+    group: "Package Root, Witnesses & Audit"
+    lines: 48
+    sha256: "965236d6463024bcfcb97bf9429a5d9175e3e44384436548b4188eb96d1eb3b4"
+
+audited_theorems:
+  - name: "FactorForgeFormal.Proofs.tropIntSemiringLaws"
+    module: "Proofs/Tropical.lean"
+    axioms: [propext, Quot.sound]
+  - name: "FactorForgeFormal.Proofs.tropIntOrderLaws"
+    module: "Proofs/Tropical.lean"
+    axioms: [propext, Quot.sound]
+  - name: "FactorForgeFormal.Proofs.stepSeqAppend"
+    module: "Proofs/Automaton.lean"
+    axioms: [propext]
+  - name: "FactorForgeFormal.Proofs.safeSeqAppend"
+    module: "Proofs/Automaton.lean"
+    axioms: [propext]
+  - name: "FactorForgeFormal.Proofs.stepCodonSafeSound"
+    module: "Proofs/Automaton.lean"
+    axioms: [propext]
+  - name: "FactorForgeFormal.Proofs.stepCodonSafeComplete"
+    module: "Proofs/Automaton.lean"
+    axioms: [propext]
+  - name: "FactorForgeFormal.Proofs.fullConstructSafe"
+    module: "Proofs/Automaton.lean"
+    axioms: [propext]
+  - name: "FactorForgeFormal.Proofs.geneticCodePartition64"
+    module: "Proofs/GeneticCode.lean"
+    axioms: []
+  - name: "FactorForgeFormal.Proofs.gcConservation"
+    module: "Proofs/ExactDP.lean"
+    axioms: [propext, Classical.choice, Quot.sound]
+  - name: "FactorForgeFormal.Proofs.proteinPreservationAndGC"
+    module: "Proofs/ExactDP.lean"
+    axioms: [propext, Classical.choice, Quot.sound]
+  - name: "FactorForgeFormal.Proofs.dpSoundness"
+    module: "Proofs/ExactDP.lean"
+    axioms: [propext, Classical.choice, Quot.sound]
+  - name: "FactorForgeFormal.Proofs.dpCompleteness"
+    module: "Proofs/ExactDP.lean"
+    axioms: [propext, Classical.choice, Quot.sound]
+  - name: "FactorForgeFormal.Proofs.exactGlobalOptimality"
+    module: "Proofs/ExactDP.lean"
+    axioms: [propext, Classical.choice, Quot.sound]
+  - name: "FactorForgeFormal.Proofs.dpOptimizeEndToEnd"
+    module: "Proofs/ExactDP.lean"
+    axioms: [propext, Classical.choice, Quot.sound]
+  - name: "FactorForgeFormal.Proofs.gcEnvelopeAndPruningAdmissible"
+    module: "Proofs/ExactDP.lean"
+    axioms: [propext, Classical.choice, Quot.sound]
+  - name: "FactorForgeFormal.Proofs.synonymousEnvelopeUnsat"
+    module: "Proofs/ExactDP.lean"
+    axioms: [propext, Classical.choice, Quot.sound]
+  - name: "FactorForgeFormal.Proofs.tasepRampBoundsAndMonotonicity"
+    module: "Proofs/KineticAndParity.lean"
+    axioms: [propext, Quot.sound]
+  - name: "FactorForgeFormal.Proofs.zeroWeightParity"
+    module: "Proofs/KineticAndParity.lean"
+    axioms: [propext, Quot.sound]
+  - name: "FactorForgeFormal.Proofs.pathLexTotalOrder"
+    module: "Proofs/KineticAndParity.lean"
+    axioms: [propext, Quot.sound]
+  - name: "FactorForgeFormal.Proofs.approxScoreExactness"
+    module: "Proofs/KineticAndParity.lean"
+    axioms: [propext, Quot.sound]
+
+audited_witnesses:
+  - name: "FactorForgeFormal.Witnesses.witness_malformed_codon_rejected"
+    module: "Witnesses.lean"
+    axioms: [propext]
+  - name: "FactorForgeFormal.Witnesses.witness_sl_wellFormedMenu"
+    module: "Witnesses.lean"
+    axioms: [propext]
+  - name: "FactorForgeFormal.Witnesses.witness_leftFlank_safe"
+    module: "Witnesses.lean"
+    axioms: [propext, Quot.sound]
+  - name: "FactorForgeFormal.Witnesses.witness_sl_feasible"
+    module: "Witnesses.lean"
+    axioms: [propext, Quot.sound]
+  - name: "FactorForgeFormal.Witnesses.witness_dpBest_sl_exact"
+    module: "Witnesses.lean"
+    axioms: [propext, Classical.choice, Quot.sound]
+  - name: "FactorForgeFormal.Witnesses.witness_dpOptimize_sl_end_to_end"
+    module: "Witnesses.lean"
+    axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+  - name: "FactorForgeFormal.Witnesses.witness_tct_rejected"
+    module: "Witnesses.lean"
+    axioms: [propext, Quot.sound]
+  - name: "FactorForgeFormal.Witnesses.witness_gc_and_protein_preservation"
+    module: "Witnesses.lean"
+    axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+  - name: "FactorForgeFormal.Witnesses.witness_gc_pruning_admissible"
+    module: "Witnesses.lean"
+    axioms: [propext, Classical.choice, Quot.sound]
+  - name: "FactorForgeFormal.Witnesses.witness_tasep_ramp"
+    module: "Witnesses.lean"
+    axioms: [propext, Quot.sound]
+  - name: "FactorForgeFormal.Witnesses.witness_zero_weight_parity"
+    module: "Witnesses.lean"
+    axioms: [propext, Quot.sound]
+  - name: "FactorForgeFormal.Witnesses.witness_path_lex_order"
+    module: "Witnesses.lean"
+    axioms: [propext, Quot.sound]
+  - name: "FactorForgeFormal.Witnesses.witness_approx_margin_exactness"
+    module: "Witnesses.lean"
+    axioms: [propext, Quot.sound]
+  - name: "FactorForgeFormal.Witnesses.witness_unsat_gc"
+    module: "Witnesses.lean"
+    axioms: [propext, Classical.choice, Quot.sound]
